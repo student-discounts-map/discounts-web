@@ -1,15 +1,34 @@
 'use client'
 
-import { Dumbbell, Shirt, Ticket, UtensilsCrossed, type LucideIcon } from 'lucide-react'
+
+import {
+  BookOpen,
+  Coffee,
+  Dumbbell,
+  Ellipsis,
+  Shirt,
+  Ticket,
+  UtensilsCrossed,
+  type LucideIcon,
+} from 'lucide-react'
 import { CATEGORIES, type Category } from '@/lib/places'
 import { cn } from '@/lib/utils'
 
 const ICONS: Record<Category, LucideIcon> = {
   food: UtensilsCrossed,
+  coffee: Coffee,
+  entertainment: Ticket,
+  clothing: Shirt,
+  education: BookOpen,
+  sports: Dumbbell,
+  other: Ellipsis,
+
+  // Совместимость со старыми тестовыми данными.
   clothes: Shirt,
   fun: Ticket,
   sport: Dumbbell,
 }
+
 
 type CategoryFiltersProps = {
   active: Category[]
