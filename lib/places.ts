@@ -1,4 +1,16 @@
-export type Category = 'food' | 'clothes' | 'fun' | 'sport'
+
+export type Category =
+  | 'food'
+  | 'coffee'
+  | 'entertainment'
+  | 'clothing'
+  | 'education'
+  | 'sports'
+  | 'other'
+  // Старые значения сохраняем для существующих тестовых данных.
+  | 'clothes'
+  | 'fun'
+  | 'sport'
 
 export type Place = {
   id: string
@@ -14,19 +26,29 @@ export type Place = {
 
 export const CATEGORIES: { id: Category; label: string }[] = [
   { id: 'food', label: 'Еда' },
-  { id: 'clothes', label: 'Одежда' },
-  { id: 'fun', label: 'Развлечения' },
-  { id: 'sport', label: 'Спорт' },
+  { id: 'coffee', label: 'Кофейни' },
+  { id: 'entertainment', label: 'Развлечения' },
+  { id: 'clothing', label: 'Одежда' },
+  { id: 'education', label: 'Образование' },
+  { id: 'sports', label: 'Спорт' },
+  { id: 'other', label: 'Другое' },
 ]
 
 export const CATEGORY_LABEL: Record<Category, string> = {
   food: 'Еда',
+  coffee: 'Кофейни',
+  entertainment: 'Развлечения',
+  clothing: 'Одежда',
+  education: 'Образование',
+  sports: 'Спорт',
+  other: 'Другое',
+
   clothes: 'Одежда',
   fun: 'Развлечения',
   sport: 'Спорт',
 }
 
-export const MAP_CENTER: [number, number] = [55.7558, 37.6173]
+export const MAP_CENTER: [number, number] = [60.0072, 30.3753]
 
 export const PLACES: Place[] = [
   {
